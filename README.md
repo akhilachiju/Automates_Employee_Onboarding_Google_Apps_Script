@@ -18,7 +18,7 @@ Google Apps Script solution for automating HR processes including employee onboa
 4. Calendar Event: First day orientation scheduled
 5. Data Analysis: Department statistics updated
 
-## 🔧 Code Structure
+##  Code Structure
 
 ```javascript
 // Main automation trigger
